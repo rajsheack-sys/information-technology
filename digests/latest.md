@@ -10,16 +10,18 @@ Sources are public RSS headlines with links to the original articles.
 - [US passes bill to ban prediction market bets on death and war](https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss) — BBC Technology, Science & Technology (important, surprising)
 - [Rise in rare bird sightings part of climate change](https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss) — BBC Science, Science & Technology (important, surprising)
 - [Trump says he will not sign bill that puts tight limits on AI chip exports](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss) — BBC World, Global (important)
+- [Thousands flee Sudan border fighting as Ethiopia tensions rise](https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss) — Al Jazeera, Global (important)
 - [Southern Australia warned of ‘catastrophic’ bushfire risk](https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss) — Al Jazeera, Global (important)
 - [Morocco’s Israel ties face public opposition over Gaza war](https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss) — Al Jazeera, Global (important)
 - [75,000 Palestinians killed in Israel’s genocidal war on Gaza](https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss) — Al Jazeera, Global (important)
 - [China warns of global economic chaos over US chip law](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss) — BBC Asia, Asia (important)
-- [Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches](https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece) — The Hindu, Asia (important)
 
 ## Global
 
 - [Trump says he will not sign bill that puts tight limits on AI chip exports](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss) — BBC World
   Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
+- [Thousands flee Sudan border fighting as Ethiopia tensions rise](https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss) — Al Jazeera
+  UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.
 - [Southern Australia warned of ‘catastrophic’ bushfire risk](https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss) — Al Jazeera
   Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.
 - [Morocco’s Israel ties face public opposition over Gaza war](https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss) — Al Jazeera
@@ -32,8 +34,6 @@ Sources are public RSS headlines with links to the original articles.
   Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 - [Two women killed by intercepted Houthi missile debris in Riyadh, officials say](https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss) — BBC World
   The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
-- [Why has the US launched an attack on Cuba?](https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss) — BBC World
-  BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.
 
 ## Asia
 
@@ -70,8 +70,8 @@ Sources are public RSS headlines with links to the original articles.
   It follows calls from the Ukrainian President and several European countries for a longer ceasefire.
 - [Deadly strike on Kyiv damages homes and school ahead of ceasefire](https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss) — BBC Europe
   The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
-- [Choking fires, deadly heat and devastating floods: 2026 in extreme weather](https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026) — The Guardian Europe
-  People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservativ
+- [El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods](https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods) — Euronews
+  The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.
 
 ## Americas
 
