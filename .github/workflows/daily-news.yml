@@ -1,0 +1,50 @@
+name: Daily World News Digest
+
+on:
+  schedule:
+    # 02:30 UTC = 08:00 IST, every day
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run news bot (emails only if secrets are configured)
+        env:
+          NEWS_EMAIL_TO: ${{ secrets.NEWS_EMAIL_TO }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+        run: python news_bot.py --email --output-dir digests
+
+      - name: Upload digest artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: world-news-digest
+          path: digests/
+
+      - name: Commit digest back to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add digests/
+          if git diff --cached --quiet; then
+            echo "No digest changes to commit."
+          else
+            git commit -m "Daily world news digest $(date -u +%F)"
+            git push
+          fi
