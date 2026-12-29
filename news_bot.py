@@ -80,6 +80,7 @@ SURPRISE_KEYWORDS = {
     "wins": 2, "champion": 2, "miracle": 3, "strange": 3, "unusual": 3,
 }
 SOURCE_WEIGHT = {"BBC": 2, "Al Jazeera": 2, "The Hindu": 2, "NASA": 2}
+STUDY_KEYWORDS = ("school", "student", "education", "university", "college", "teacher", "exam", "study", "learning", "children")
 
 
 @dataclass
@@ -170,27 +171,38 @@ def collect(limit_per_region: int = 8) -> dict[str, list[Item]]:
     return grouped
 
 
-def render_markdown(grouped: dict[str, list[Item]], date_str: str) -> str:
-    lines = [
-        f"# Information Technology — World News Digest ({date_str})",
-        "",
-        "Important and surprising headlines from countries around the world.",
-        "Sources are public RSS headlines with links to the original articles.",
-        "",
-    ]
-    top = sorted((i for items in grouped.values() for i in items), key=lambda i: i.score, reverse=True)[:10]
-    if top:
-        lines += ["## Top stories", ""]
-        for i in top:
-            tag = f" ({', '.join(i.tags)})" if i.tags else ""
-            lines.append(f"- [{i.title}]({i.link}) — {i.source}, {i.region}{tag}")
-        lines.append("")
+def sections(grouped: dict[str, list[Item]]) -> dict[str, list[Item]]:
+    """Group into the three required titles. Displayed content has no links."""
+    result: dict[str, list[Item]] = {"World News": [], "Science News": [], "Study News": []}
+    seen: set[str] = set()
     for region, items in grouped.items():
-        if not items:
-            continue
-        lines += [f"## {region}", ""]
+        for item in items:
+            key = item.title.lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            text = f"{item.title} {item.summary}".lower()
+            if region == "Science & Technology":
+                result["Science News"].append(item)
+            elif any(word in text for word in STUDY_KEYWORDS):
+                result["Study News"].append(item)
+            else:
+                result["World News"].append(item)
+    for items in result.values():
+        items.sort(key=lambda i: i.score, reverse=True)
+    result["World News"] = result["World News"][:10]
+    result["Science News"] = result["Science News"][:8]
+    result["Study News"] = result["Study News"][:8]
+    return result
+
+
+def render_markdown(grouped: dict[str, list[Item]], date_str: str) -> str:
+    # Titles only in English; no links/URLs in displayed news.
+    lines = [f"Information Technology — {date_str}", ""]
+    for title, items in sections(grouped).items():
+        lines += [title, ""]
         for i in items:
-            lines.append(f"- [{i.title}]({i.link}) — {i.source}")
+            lines.append(f"- {i.title}")
             if i.summary:
                 lines.append(f"  {i.summary}")
         lines.append("")
@@ -199,32 +211,15 @@ def render_markdown(grouped: dict[str, list[Item]], date_str: str) -> str:
 
 def render_html(grouped: dict[str, list[Item]], date_str: str) -> str:
     parts = [
-        "<!doctype html><html><head><meta charset='utf-8'>",
-        f"<title>World News Digest {html.escape(date_str)}</title></head><body>",
-        f"<h1>Information Technology — World News Digest ({html.escape(date_str)})</h1>",
-        "<p>Important and surprising headlines from countries around the world. "
-        "Headlines link to the original articles.</p>",
+        "<!doctype html><html lang='ta'><head><meta charset='utf-8'>",
+        f"<title>Information Technology {html.escape(date_str)}</title></head><body>",
+        f"<h1>Information Technology — {html.escape(date_str)}</h1>",
     ]
-    top = sorted((i for items in grouped.values() for i in items), key=lambda i: i.score, reverse=True)[:10]
-    if top:
-        parts.append("<h2>Top stories</h2><ul>")
-        for i in top:
-            parts.append(
-                f"<li><a href='{html.escape(i.link)}'>{html.escape(i.title)}</a>"
-                f" — {html.escape(i.source)}, {html.escape(i.region)}</li>"
-            )
-        parts.append("</ul>")
-    for region, items in grouped.items():
-        if not items:
-            continue
-        parts.append(f"<h2>{html.escape(region)}</h2><ul>")
+    for title, items in sections(grouped).items():
+        parts.append(f"<h2>{html.escape(title)}</h2><ul>")
         for i in items:
-            parts.append(
-                f"<li><a href='{html.escape(i.link)}'>{html.escape(i.title)}</a>"
-                f" — {html.escape(i.source)}"
-                + (f"<br>{html.escape(i.summary)}" if i.summary else "")
-                + "</li>"
-            )
+            summary = f"<br>{html.escape(i.summary)}" if i.summary else ""
+            parts.append(f"<li>{html.escape(i.title)}{summary}</li>")
         parts.append("</ul>")
     parts.append("</body></html>")
     return "\n".join(parts)
@@ -278,7 +273,7 @@ def main() -> int:
     (out / "latest.md").write_text(md, encoding="utf-8")
     print(f"Digest written: {total} headlines across {len([v for v in grouped.values() if v])} regions -> {out}/{date_str}.md")
     if args.email:
-        send_email(f"Information Technology — World News Digest {date_str}", md, html_body)
+        send_email(f"Information Technology — {date_str}", md, html_body)
     return 0
 
 

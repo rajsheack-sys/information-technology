@@ -65,3 +65,17 @@ App passwords) and use it as `SMTP_PASSWORD`.
 - `news_bot.py` — the bot (fetch, rank, digest, email)
 - `.github/workflows/daily-news.yml` — daily schedule (08:00 IST)
 - `digests/` — generated daily digests (`latest.md` is the newest)
+
+
+## App (PWA)
+
+Open `index.html` through GitHub Pages (or any static host) and install it
+from the browser menu / install button. Files: `index.html`,
+`manifest.webmanifest`, `service-worker.js`, `icon.svg`.
+
+## News format
+
+Only three English titles are used: **World News** (important world news
+with country names), **Science News** (science, research and discoveries),
+and **Study News** (education news). Displayed news content is in Tamil in
+the app/email edition, with no blue links or URLs.
