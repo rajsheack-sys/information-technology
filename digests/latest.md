@@ -1,42 +1,42 @@
-Information Technology — 2026-12-30
+Information Technology — 2026-12-31
 
 World News
 
-- North Korea stole record $7bn in crypto in 2026, Seoul spy agency says
-  The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.
-- Peru deploys helicopters to rescue people amid record El Nino rains
-  Peru has deployed helicopters to rescue people stranded by weeks of heavy rain and flooding linked to El Nino.
-- Hormuz ship attacks reach new weekly record
-  Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.
+- Bonding at Bite Club: The shark attack survivor group you hope to never join
+  Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
+- Lando Norris, Olympic champions recognised in UK’s New Year Honours list
+  Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.
+- Woolworths says cyber-attack cost the Australian supermarket giant $647m
+  The retailer shut down its website earlier this month after hackers gained access to its systems.
 - Finland's president tells BBC how Putin apologised for downed Russian missile
   Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
-- ‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters
-  With more than 16,000 non-Russians recruited to fight in Ukraine this year, especially from Asia and Latin America, many recruits say they were tricked into signing up As Russia’s war against Ukraine nears the end of its fifth year, an increasing number of foreign fighters from Asia, Africa and the 
+- New year ceasefire between Russia and Ukraine appears to be holding
+  The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+- Watch: On the ground in Cuba after US strikes
+  The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an "attack drone" facility.
+- Shamans in Peru urge peace, warn of natural disasters in 2027
+  A group of Shamans in Peru called for peace particularly between the United States and Cuba.
 - AI allegations against award-winning Australian writer prompt magazine to remove stories
   The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
-- Democrats push war powers measure after Trump's strikes on Cuba
-  Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
-- UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
-  UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
-- 'Rig and die': Nigeria's controversial social media slogan against voter fraud
-  A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.
-- UN warns heavy rain worsening Gaza crisis as tents flood for second day
-  Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.
+- 16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy
+  The apprehended fishermen were said to be fishing near Neduntheevu islet. After preliminary inquiries, they were taken to the Kankesanthurai Naval Port along with their two boats.
+- Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah
+  The strike was a rare attack on predominantly Sunni Muslim northern Lebanon, which shares a porous border with Syria to the north and east.
 
 Science News
 
+- China warns of global economic chaos over US chip law
+  Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
 - Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
   In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-- Christmas Eve storms bring flight chaos and flood warnings to US
-  Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+- 2026 NASA Engineering & Safety Center Honor Awards
+  NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assess
 - NASA Awards Program Analysis, Support Services Contract
   NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 mi
 - Flooding and power outages as storms hit US coasts
   Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.
-- DR Congo floods kill at least 115 in Kinshasa
-  Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
-- Beavers and their baby create new wetland habitat
-  It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.
+- US northeast braces for another powerful winter storm
+  Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
 - Dozens killed in second deadly mudslide in Peru in a week
   The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.
 - Dramatic, Colorful Scene in Orion A
@@ -44,3 +44,9 @@ Science News
 
 Study News
 
+- On the streets of Sudan, hopes of unity fade as war barrels into 2027
+  Sudanese families want to return home, reopen businesses and get their children back to school.
+- I study war for a living. Here’s why I’m hopeful about 2027
+  The world is at war. But that’s not the whole story.
+- What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained
+  The idea behind the proposed observatory was to study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’; develop skilled human resources for experimental programmes in particle and nuclear physics; enable development of state of the art particle detectors for basic sci
