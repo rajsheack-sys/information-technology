@@ -1,4 +1,4 @@
-Information Technology — 2027-01-01
+Information Technology — 2027-01-02
 
 World News
 
@@ -8,23 +8,25 @@ World News
   The retailer shut down its website earlier this month after hackers gained access to its systems.
 - Finland's president tells BBC how Putin apologised for downed Russian missile
   Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
-- Trump raises US auto tariffs on Canada in trade war escalation
-  Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
+- What we know about US and Israel's latest strikes on Iran
+  US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
+- Analysis: Trump reignites Iran war and readies for fight with Congress
+  The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+- David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'
+  The former foreign secretary says "a world without policemen is a very dangerous world", pointing to the US strike against Cuba and Russia's invasion of Ukraine.
 - Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
   The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
 - Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
   Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
-- Watch: On the ground in Cuba after US strikes
-  The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an "attack drone" facility.
-- Eisenkot is carrying on Netanyahu’s settlement project
-  Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.
-- As Sudan war shifts to Ethiopian border, fears of a wider conflict mount
-  Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.
-- Putin hails war effort as Russians wish for peace
-  Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.
+- As war drags on, what are Russians' hopes and fears for 2027?
+  The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
+- Three reasons the US used the ‘Mother of All Bombs’ on Iran
+  The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.
 
 Science News
 
+- Another solar eclipse? Five celestial highlights to look forward to in 2027
+  A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.
 - China warns of global economic chaos over US chip law
   Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
 - Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
@@ -39,10 +41,10 @@ Science News
   NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assess
 - Google says cutting-edge AI code stolen in Christmas hack
   The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
-- Dozens killed in second deadly mudslide in Peru in a week
-  The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.
 
 Study News
 
+- No third front or new party; will remain aligned with Congress ideology: Rohit Pawar
+  Rohit Pawar criticised the BJP-led governments at the Centre and in Maharashtra over their handling of farmers' distress, drought, women's microfinance debt and problems faced by shepherds, fishermen, students and youth
 - Serbia's student-led movement declares victory in presidential election
   Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
